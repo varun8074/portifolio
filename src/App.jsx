@@ -614,7 +614,7 @@ function App() {
             <div className="contact-actions">
               <a
                 className="button button-primary"
-                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`}
+                href={`mailto:${profile.email}`}
               >
                 <Mail size={17} /> Email me <ArrowUpRight size={16} />
               </a>
